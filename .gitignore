@@ -1,0 +1,8 @@
+# 비밀 값
+.env
+# 자동 생성
+node_modules/
+*.log
+# 운영체제가 만드는 파일
+.DS_Store
+Thumbs.db
